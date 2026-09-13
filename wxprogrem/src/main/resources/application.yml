@@ -28,7 +28,7 @@ spring:
   # AI 配置
   ai:
     zhipuai:
-      api-key: #改成自己的智谱ai密钥
+      api-key: ##
       base-url: https://open.bigmodel.cn/api/paas/v4
       embedding:
         options:
@@ -38,7 +38,7 @@ spring:
           model: GLM-4-Flash
     deepseek:
       base-url: https://api.deepseek.com
-      api-key: #改成自己的deepseek密钥
+      api-key: sk-7553aafcfde443f5b9f0776b37a240cf
       chat:
         options:
           model: deepseek-chat
@@ -72,9 +72,9 @@ mybatis:
 sky:
   alioss:
     endpoint: oss-cn-beijing.aliyuncs.com
-    bucket-name: #改成自己的oss
-    access-key-id: #改成自己的oss
-    access-key-secret: #改成自己的oss
+    bucket-name:  #
+    access-key-id: #
+    access-key-secret: #
 #debug: true
 
   # ElasticSearch
@@ -84,3 +84,9 @@ sky:
     elasticsearch:
       repositories:
         enabled: true
+
+ragflow:
+  base-url: https://cloud.ragflow.io
+  api-key: ##ragflow-IUaEyGXc8jtlmUT87Vro7ycrei801zW8-qFDUWH8GVA
+  chat-id: ##"f644a61caf7d111f8d97619098c31dd0"
+  model: ##"glm-4-flash@ZHIPU-AI"

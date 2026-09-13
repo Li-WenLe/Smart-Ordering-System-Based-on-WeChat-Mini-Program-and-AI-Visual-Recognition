@@ -21,7 +21,7 @@ public class WebMvcConfigure implements WebMvcConfigurer {
                         "/admin/login",
                         "/admin/regist",
                         "/user/**",
-                        "/ai",
+                        "/ai/**",
                         "/chat",
                         "/upload/**",
                         "/user/voucher/**",
