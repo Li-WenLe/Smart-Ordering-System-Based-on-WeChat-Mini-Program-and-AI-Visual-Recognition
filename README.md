@@ -45,7 +45,7 @@
 | --- | --- |
 | 用户端 | 微信小程序 |
 | 管理端 | Vue 3、Vue Router、Vuex、Element Plus、ECharts |
-| 核心后端 | Spring Boot 3、MyBatis、MySQL、Redis、WebScoket、Rag、Embedding |
+| 核心后端 | Spring Boot 3、MyBatis、MySQL、Redis、WebScoket、Rag、Embedding、ES|
 | 缓存与消息 | Redis、RabbitMQ |
 | AI 服务 | Spring AI、智谱 AI、DeepSeek、RagFlow |
 | 图像识别 | Django、PyTorch、OpenCV |
